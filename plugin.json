@@ -1,0 +1,8 @@
+{
+  "name": "linux-dev",
+  "displayName": "Linux & Embedded Linux Dev",
+  "version": "1.0.0",
+  "description": "Linux kernel, embedded Linux (OpenWrt, Buildroot, Yocto), manpage, and read-only remote Linux diagnostics MCP integration and skill.",
+  "author": "Noosak",
+  "repository": "https://github.com/Noosak/linux-dev"
+}
