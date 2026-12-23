@@ -14,7 +14,7 @@ Before relying on memory for syscall flags, kernel APIs across versions, or sysc
    - Linux kernel: `torvalds/linux`
    - Bootloader: `u-boot/u-boot`
    - Embedded distros: `openwrt/openwrt`, `buildroot/buildroot`
-3. **Read-only remote host diagnostics (`linux-mcp-server` MCP)**: Use for safe, non-mutating inspection of remote Linux machines (system info, logs/journal, services, storage, network, performance metrics) before making changes.
+3. **Read-only remote host diagnostics (`linux_diagnostics` MCP)**: Use for safe, non-mutating inspection of remote Linux machines (system info, logs/journal, services, storage, network, performance metrics) before making changes.
 
 ## Workflow guardrails
 
