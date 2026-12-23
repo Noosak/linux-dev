@@ -1,4 +1,4 @@
-# Contributing & Update Discipline (`zephyr-linux-dev`)
+# Contributing & Update Discipline (`linux-dev`)
 
 Keep every skill, rule, and helper script portable, deterministic, and free of machine-local assumptions:
 
